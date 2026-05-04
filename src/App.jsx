@@ -1,7 +1,6 @@
 import React from 'react'
 import Hello from './hello'
 import Boot from './boot'
-import 'bootstrap/dist/css/bootstrap.min.css';
 import { BrowserRouter as Router, Routes, Route, NavLink } from 'react-router-dom';
 import Puma from './Puma';
 import Adidas from './Adidas';
